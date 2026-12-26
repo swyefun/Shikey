@@ -2,6 +2,8 @@
 
 Steam 仓库清单下载器，基于 [Onekey](https://github.com/ikunshare/Onekey)（原作者 ikun0014）修改，支持 SteamTools / OpenSteamTool、KeySteamTool（`.ks`）与 GreenLuma。
 
+图标人物：圣代桥冰织（聖代橋氷織，《甜糖热恋！》）
+
 ## 使用方法
 
 1. 到 [Releases](https://github.com/swyefun/Shikey/releases) 下载最新版本并运行。
