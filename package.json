@@ -1,0 +1,23 @@
+{
+  "name": "shikey",
+  "version": "1.5.4",
+  "description": "Shikey - Steam 仓库清单下载器（基于 Onekey 修改）",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/swyefun/Shikey.git"
+  },
+  "originalRepository": "https://github.com/ikunshare/Onekey",
+  "keywords": [
+    "Onekey"
+  ],
+  "author": "ikun0014",
+  "license": "GPL-2.0",
+  "bugs": {
+    "url": "https://github.com/swyefun/Shikey/issues"
+  },
+  "homepage": "https://github.com/swyefun/Shikey#readme"
+}

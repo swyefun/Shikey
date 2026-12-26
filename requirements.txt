@@ -1,0 +1,5 @@
+colorama==0.4.6
+cryptography>=42.0.0
+httpx==0.28.1
+logzero==1.7.0
+vdf==3.4
